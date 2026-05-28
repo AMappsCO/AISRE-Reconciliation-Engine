@@ -1,0 +1,5 @@
+MSISDN,Billing_Status,Network_Status,Plan_Type,Monthly_Charge,Service_Type,Data_Usage_GB,Discrepancy_Type
+61322719242,ACTIVE,INACTIVE,Postpaid,99.03,Voice+Data,15.27,Service Mismatch
+61358715250,ACTIVE,INACTIVE,Postpaid,69.31,Data,42.08,Service Mismatch
+61370472382,ACTIVE,INACTIVE,Enterprise,49.56,Voice,41.38,Service Mismatch
+61393139152,ACTIVE,INACTIVE,Prepaid,116.75,Voice,38.75,Service Mismatch
